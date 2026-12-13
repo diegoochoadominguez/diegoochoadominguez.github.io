@@ -23,23 +23,24 @@ var TEXTOS = {
     "nav.contact": "Contacto",
 
     "hero.eyebrow": "Madrid · España",
-    "hero.lede": "Soy biólogo y tengo el máster en Agricultural Biosciences de la TUM, en Múnich. Ahora busco un doctorado o un puesto de I+D en biología molecular de plantas u hongos.",
+    "hero.lede": "Soy biólogo y tengo el máster en Agricultural Biosciences de la TUM, en Múnich. Ahora busco un doctorado o un puesto de I+D en biología molecular de plantas u hongos, preferentemente en Madrid.",
     "hero.ctaWork": "Mi investigación",
     "hero.ctaCv": "Descargar CV",
     "social.email": "Correo",
     "social.emailLabel": "Correo",
 
     "about.title": "Sobre mí",
-    "about.p1": "Estudié Biología en la Universidad de Córdoba. En 2021 me fui a Múnich a hacer el máster en la TUM, lo terminé en 2025 y desde entonces vivo en Madrid.",
+    "about.p1": "Soy de Córdoba y estudié Biología en su universidad. En 2021 me fui a Múnich y viví allí cinco años. Hice el máster en Agricultural Biosciences de la TUM, que terminé en 2025, y me quedé hasta septiembre de 2026, cuando volví a España. Ahora vivo en Madrid.",
     "about.p2": "En Múnich pasé por cuatro grupos bastante distintos: biotecnología de hongos con Philipp Benz, genética de plantas con Caroline Gutjahr, interacción raíz-suelo con Mutez Ahmed y agricultura de precisión con Kang Yu. Así que he hecho un poco de todo: CRISPR y clonaje, fenotipado en placa, en invernadero y en campo, y bastante análisis de datos en R y Python.",
     "about.p3": "Lo que más me interesa es cómo plantas y hongos detectan y mueven las moléculas de su entorno: azúcares de la pared celular, hormonas, nutrientes del suelo. Casi todo lo que he hecho tiene que ver con eso de una forma u otra.",
+    "about.p4": "Fuera del laboratorio, me gusta mucho el cine.",
 
     "work.title": "Investigación",
 
-    "work.tfm.title": "Transporte de ácido galacturónico en <i>Aspergillus niger</i>",
-    "work.tfm.meta": "Trabajo Fin de Máster · Fungal Biotechnology in Wood Science, TUM · con J. Philipp Benz y Elisabeth Tamayo · jul 2024 – mar 2025",
-    "work.tfm.p1": "<i>A. niger</i> puede aprovechar la pectina de los residuos agrícolas, pero no estaba claro qué transportadores meten el ácido D-galacturónico en la célula. Para averiguarlo hice ocho cepas mutantes con CRISPR/Cas9, entre ellas dobles mutantes y un triple mutante de los transportadores <i>gat</i>. Diseñé cuatro gRNAs nuevos y monté unos quince plásmidos por Golden Gate y Gibson.",
-    "work.tfm.p2": "Adapté el ensayo de captación de azúcares a placas de 24 pocillos con medida por HPAEC-PAD, y pasó de durar varios días a 30–60 minutos. Con los datos de RNA-seq fui descartando entre 158 genes diferencialmente expresados hasta quedarme con dos transportadores MFS candidatos, cuya estructura modelé con AlphaFold y comparé con Foldseek. También me di cuenta de que la cepa base del grupo estaba mal identificada, así que hubo que reinterpretar experimentos anteriores.",
+    "work.tfm.title": "Ingeniería metabólica de <i>Aspergillus niger</i> para producir ácido D-galacturónico a partir de residuos agrícolas",
+    "work.tfm.meta": "Trabajo Fin de Máster · Fungal Biotechnology in Wood Science, TUM · con J. Philipp Benz y Elisabeth Tamayo · jul 2024 – mar 2025 · nota 1,6",
+    "work.tfm.p1": "<i>A. niger</i> puede aprovechar la pectina de los residuos agrícolas, pero no estaba claro qué transportadores meten el ácido D-galacturónico en la célula. Para averiguarlo hice ocho cepas mutantes con CRISPR/Cas9, entre ellas dobles mutantes y un triple mutante de los transportadores <i>gat</i>. Diseñé cuatro gRNAs nuevos, monté unos quince plásmidos por Golden Gate y Gibson, transformé protoplastos y usé contraselección con 5-FOA.",
+    "work.tfm.p2": "Adapté el ensayo de captación de azúcares a placas de 24 pocillos con medida por HPAEC-PAD, y pasó de durar varios días a 30–60 minutos. También preparé las muestras de RNA-seq. El análisis bioinformático lo hizo una empresa, y a partir de sus resultados hice los gráficos y la interpretación: de 158 genes diferencialmente expresados llegué a dos transportadores MFS candidatos, cuya estructura modelé con AlphaFold y comparé con Foldseek. Además me di cuenta de que la cepa base del grupo estaba mal identificada (era ΔgatB y no ΔgatA), así que hubo que reinterpretar experimentos anteriores.",
 
     "work.hiwi.title": "Karrikinas y pelos radiculares en <i>Arabidopsis</i>",
     "work.hiwi.meta": "Asistente de investigación · Plant Genetics, TUM · con Caroline Gutjahr · may 2022 – mar 2023",
@@ -49,7 +50,7 @@ var TEXTOS = {
     "work.root.title": "Sequía en maíz y girasol",
     "work.root.meta": "Proyecto de investigación · Root-Soil Interaction, TUM · con Mutez A. Ahmed y Mohanned Abdalla · jul – sep 2022 · nota 1,3",
     "work.root.p1": "El maíz y el girasol responden a la sequía de forma distinta (uno es isohídrico y el otro anisohídrico), y el proyecto comparaba esa respuesta en dos tipos de suelo. Diseñé y llevé el ensayo yo solo, desde preparar los sustratos hasta cosechar las raíces.",
-    "work.root.p2": "Seguí la humedad del suelo con sensores TEROS 10 y TEROS 21 y la transpiración con balanzas de registro continuo, y cada 48 h medía las plantas con cámara de Scholander, porómetro y SPAD. Después limpié y analicé los datos en R y escribí el informe.",
+    "work.root.p2": "Seguí la humedad del suelo con sensores TEROS 10 y TEROS 21 y la transpiración con balanzas de registro continuo, y cada 48 h medía las plantas con cámara de Scholander, porómetro y SPAD. También tomé muestras para medir ABA. Después limpié y analicé los datos en R y escribí el informe.",
 
     "work.smart.title": "Altura de cubierta con dron para estimar biomasa en trigo",
     "work.smart.meta": "Proyecto de investigación · Precision Agriculture, TUM · con Kang Yu · feb – jun 2024 · nota 1,3",
@@ -57,9 +58,9 @@ var TEXTOS = {
     "work.smart.p2": "La altura del dron se correlacionó con la medida en campo (r de hasta 0,78) y el SPAD con la biomasa (r ≈ 0,90). Además, 120 kg N/ha rindieron igual que 180, un tercio menos de fertilizante. Hice el análisis estadístico con el resto del equipo y escribí los métodos y las conclusiones del informe.",
 
     "work.uco.title": "Una enzima del metabolismo de ureidos en <i>E. coli</i>",
-    "work.uco.meta": "Alumno interno y TFG · Fisiología Vegetal, Universidad de Córdoba · con Alfonso Muñoz · 2019 – 2020",
+    "work.uco.meta": "Alumno interno y TFG · Fisiología Vegetal, Universidad de Córdoba · con Alfonso Muñoz y G. Gálvez · 2019 – 2020",
     "work.uco.p1": "El grupo estudiaba una ruta alternativa de uso de los ureidos en la planta, y para eso hacía falta producir en <i>E. coli</i> la ureidoglicina aminohidrolasa de <i>Arabidopsis</i>. Amplifiqué el gen desde cDNA de hoja, lo cloné por Gateway en un vector de expresión con cola de histidinas (comprobando cada paso por PCR de colonia, digestión y secuenciación), induje la expresión con IPTG y detecté la proteína de 37 kDa por SDS-PAGE, Coomassie y Western blot anti-His.",
-    "work.uco.p2": "Ya había diseñado la purificación y los ensayos de actividad cuando la COVID-19 cerró los laboratorios. El TFG acabó siendo una propuesta científico-técnica, y saqué un 9,4.",
+    "work.uco.p2": "Ya había diseñado la purificación y los ensayos de actividad cuando la COVID-19 cerró los laboratorios. El TFG, que hice con una beca de la Fundación Torres Gutiérrez, acabó siendo una propuesta científico-técnica, y saqué un 9,4.",
 
     "edu.title": "Formación",
     "edu.msc.title": "M.Sc. Agricultural Biosciences",
@@ -85,10 +86,10 @@ var TEXTOS = {
     "beyond.rep.title": "Representación estudiantil",
     "beyond.rep.body": "Fui presidente del Consejo de Estudiantes de la Facultad de Ciencias de la UCO en 2016/17, después de un año como vicepresidente.",
     "beyond.outreach.title": "Divulgación",
-    "beyond.outreach.body": "En 2019 gané el concurso de monólogos de divulgación «La Tabla Periódica es mía» de la Facultad de Ciencias. También he hablado alguna vez en la radio sobre quimiofobia y sobre ciencia y debate.",
+    "beyond.outreach.body": "En 2019 me llevé el premio de la categoría de Biología en «La Tabla Periódica es mía», el concurso de monólogos de divulgación de la Facultad de Ciencias. También he dado alguna entrevista en la Cadena SER y en Paradigma Radio sobre quimiofobia y sobre ciencia y debate.",
 
     "contact.title": "Contacto",
-    "contact.body": "Busco un doctorado o un puesto de I+D en biología molecular de plantas u hongos, biotecnología o análisis de datos. Si tienes una plaza o un proyecto en el que pueda encajar, escríbeme."
+    "contact.body": "Busco un doctorado o un puesto de I+D en biología molecular de plantas u hongos, biotecnología o análisis de datos, preferentemente en Madrid. Me interesan sobre todo los proyectos con una aplicación práctica o industrial. Si tienes una plaza o un proyecto en el que pueda encajar, escríbeme."
   },
 
   en: {
@@ -104,23 +105,24 @@ var TEXTOS = {
     "nav.contact": "Contact",
 
     "hero.eyebrow": "Madrid · Spain",
-    "hero.lede": "I'm a biologist with an M.Sc. in Agricultural Biosciences from TUM in Munich. I'm looking for a PhD position or an R&amp;D job in plant or fungal molecular biology.",
+    "hero.lede": "I'm a biologist with an M.Sc. in Agricultural Biosciences from TUM in Munich. I'm looking for a PhD position or an R&amp;D job in plant or fungal molecular biology, ideally in Madrid.",
     "hero.ctaWork": "My research",
     "hero.ctaCv": "Download CV",
     "social.email": "Email",
     "social.emailLabel": "Email",
 
     "about.title": "About me",
-    "about.p1": "I studied Biology at the University of Córdoba. In 2021 I moved to Munich for the master's at TUM, finished it in 2025, and have lived in Madrid since.",
+    "about.p1": "I'm from Córdoba and studied Biology at the university there. In 2021 I moved to Munich and lived there for five years. I did the M.Sc. in Agricultural Biosciences at TUM, finishing in 2025, and stayed on until September 2026, when I came back to Spain. I now live in Madrid.",
     "about.p2": "In Munich I worked in four quite different groups: fungal biotechnology with Philipp Benz, plant genetics with Caroline Gutjahr, root-soil interaction with Mutez Ahmed and precision agriculture with Kang Yu. So I've done a bit of everything: CRISPR and cloning, phenotyping on plates, in the glasshouse and in the field, and a fair amount of data analysis in R and Python.",
     "about.p3": "What interests me most is how plants and fungi sense and move molecules from their surroundings: cell-wall sugars, hormones, soil nutrients. Most of what I've done connects to that in one way or another.",
+    "about.p4": "Outside the lab, I really like films.",
 
     "work.title": "Research",
 
-    "work.tfm.title": "Galacturonic acid transport in <i>Aspergillus niger</i>",
-    "work.tfm.meta": "Master's thesis · Fungal Biotechnology in Wood Science, TUM · with J. Philipp Benz and Elisabeth Tamayo · Jul 2024 – Mar 2025",
-    "work.tfm.p1": "<i>A. niger</i> can use the pectin in agricultural waste, but it wasn't clear which transporters carry D-galacturonic acid into the cell. To find out, I made eight mutant strains with CRISPR/Cas9, including double mutants and a triple mutant of the <i>gat</i> transporters. I designed four new gRNAs and assembled around fifteen plasmids by Golden Gate and Gibson.",
-    "work.tfm.p2": "I moved the sugar-uptake assay to 24-well plates with HPAEC-PAD measurement, which took it from several days to 30–60 minutes. Working through the RNA-seq data, I narrowed 158 differentially expressed genes down to two candidate MFS transporters, whose structures I modelled with AlphaFold and compared with Foldseek. I also realised that the group's base strain had been misidentified, so earlier experiments had to be reinterpreted.",
+    "work.tfm.title": "Metabolic engineering of <i>Aspergillus niger</i> for D-galacturonic acid production from agricultural waste",
+    "work.tfm.meta": "Master's thesis · Fungal Biotechnology in Wood Science, TUM · with J. Philipp Benz and Elisabeth Tamayo · Jul 2024 – Mar 2025 · grade 1.6",
+    "work.tfm.p1": "<i>A. niger</i> can use the pectin in agricultural waste, but it wasn't clear which transporters carry D-galacturonic acid into the cell. To find out, I made eight mutant strains with CRISPR/Cas9, including double mutants and a triple mutant of the <i>gat</i> transporters. I designed four new gRNAs, assembled around fifteen plasmids by Golden Gate and Gibson, transformed protoplasts and used 5-FOA counterselection.",
+    "work.tfm.p2": "I moved the sugar-uptake assay to 24-well plates with HPAEC-PAD measurement, which took it from several days to 30–60 minutes. I also prepared the RNA-seq samples. The bioinformatic analysis was done by a company, and from their results I made the plots and the interpretation: from 158 differentially expressed genes I got down to two candidate MFS transporters, whose structures I modelled with AlphaFold and compared with Foldseek. I also realised that the group's base strain had been misidentified (it was ΔgatB, not ΔgatA), so earlier experiments had to be reinterpreted.",
 
     "work.hiwi.title": "Karrikins and root hairs in <i>Arabidopsis</i>",
     "work.hiwi.meta": "Research assistant · Plant Genetics, TUM · with Caroline Gutjahr · May 2022 – Mar 2023",
@@ -130,7 +132,7 @@ var TEXTOS = {
     "work.root.title": "Drought in maize and sunflower",
     "work.root.meta": "Research project · Root-Soil Interaction, TUM · with Mutez A. Ahmed and Mohanned Abdalla · Jul – Sep 2022 · grade 1.3",
     "work.root.p1": "Maize and sunflower respond to drought differently (one is isohydric, the other anisohydric), and the project compared that response in two soil types. I designed and ran the experiment on my own, from preparing the substrates to harvesting the roots.",
-    "work.root.p2": "I tracked soil moisture with TEROS 10 and TEROS 21 sensors and transpiration with continuously logging balances, and every 48 h measured the plants with a Scholander chamber, a porometer and SPAD. Then I cleaned and analysed the data in R and wrote the report.",
+    "work.root.p2": "I tracked soil moisture with TEROS 10 and TEROS 21 sensors and transpiration with continuously logging balances, and every 48 h measured the plants with a Scholander chamber, a porometer and SPAD. I also took samples for ABA measurement. Then I cleaned and analysed the data in R and wrote the report.",
 
     "work.smart.title": "Drone-measured canopy height as a proxy for wheat biomass",
     "work.smart.meta": "Research project · Precision Agriculture, TUM · with Kang Yu · Feb – Jun 2024 · grade 1.3",
@@ -138,9 +140,9 @@ var TEXTOS = {
     "work.smart.p2": "Drone height correlated with the field measurement (r up to 0.78) and SPAD with biomass (r ≈ 0.90). On top of that, 120 kg N/ha yielded as much as 180, a third less fertiliser. I did the statistical analysis with the rest of the team and wrote the methods and conclusions of the report.",
 
     "work.uco.title": "A ureide-metabolism enzyme in <i>E. coli</i>",
-    "work.uco.meta": "Undergraduate research student and final-year thesis · Plant Physiology, University of Córdoba · with Alfonso Muñoz · 2019 – 2020",
+    "work.uco.meta": "Undergraduate research student and final-year thesis · Plant Physiology, University of Córdoba · with Alfonso Muñoz and G. Gálvez · 2019 – 2020",
     "work.uco.p1": "The group was studying an alternative route for ureide use in plants, which needed <i>Arabidopsis</i> ureidoglycine aminohydrolase produced in <i>E. coli</i>. I amplified the gene from leaf cDNA, cloned it by Gateway into a His-tagged expression vector (checking each step by colony PCR, restriction digest and sequencing), induced expression with IPTG and detected the 37 kDa protein by SDS-PAGE, Coomassie staining and anti-His Western blot.",
-    "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis ended up as a scientific-technical proposal and got a 9.4/10.",
+    "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis, funded by a Fundación Torres Gutiérrez grant, ended up as a scientific-technical proposal and got a 9.4/10.",
 
     "edu.title": "Education",
     "edu.msc.title": "M.Sc. Agricultural Biosciences",
@@ -166,10 +168,10 @@ var TEXTOS = {
     "beyond.rep.title": "Student representation",
     "beyond.rep.body": "I was president of the Student Council of the Faculty of Sciences at the University of Córdoba in 2016/17, after a year as vice-president.",
     "beyond.outreach.title": "Science outreach",
-    "beyond.outreach.body": "In 2019 I won the Faculty of Sciences' «La Tabla Periódica es mía» science-monologue competition, and I've occasionally talked on the radio about chemophobia and about science and debating.",
+    "beyond.outreach.body": "In 2019 I won the Biology prize at «La Tabla Periódica es mía», the Faculty of Sciences' science-monologue competition. I've also given the occasional interview on Cadena SER and Paradigma Radio about chemophobia and about science and debating.",
 
     "contact.title": "Contact",
-    "contact.body": "I'm looking for a PhD position or an R&amp;D job in plant or fungal molecular biology, biotechnology or data analysis. If you have a position or a project I might fit into, please get in touch."
+    "contact.body": "I'm looking for a PhD position or an R&amp;D job in plant or fungal molecular biology, biotechnology or data analysis, ideally in Madrid. I'm most interested in projects with a practical or industrial application. If you have a position or a project I might fit into, please get in touch."
   }
 };
 
