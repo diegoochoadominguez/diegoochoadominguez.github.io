@@ -33,7 +33,7 @@ var TEXTOS = {
     "about.p1": "Soy de Córdoba y estudié Biología en su universidad. En 2021 me fui a Múnich y viví allí cinco años. Hice el máster en Agricultural Biosciences de la TUM, que terminé en 2025, y me quedé hasta septiembre de 2026, cuando volví a España. Ahora vivo en Madrid.",
     "about.p2": "En Múnich pasé por cuatro grupos bastante distintos: biotecnología de hongos con Philipp Benz, genética de plantas con Caroline Gutjahr, interacción raíz-suelo con Mutez Ahmed y agricultura de precisión con Kang Yu. Así que he hecho un poco de todo: CRISPR y clonaje, fenotipado en placa, en invernadero y en campo, y bastante análisis de datos en R y Python.",
     "about.p3": "Lo que más me interesa es cómo plantas y hongos detectan y mueven las moléculas de su entorno: azúcares de la pared celular, hormonas, nutrientes del suelo. Casi todo lo que he hecho tiene que ver con eso de una forma u otra.",
-    "about.p4": "Fuera del laboratorio, me gusta mucho el cine.",
+    "about.p4": "Fuera del laboratorio me gustan el cine, el deporte y los videojuegos. Me encanta cocinar y me apunto a cualquier plan cultural.",
 
     "work.title": "Investigación",
 
@@ -115,7 +115,7 @@ var TEXTOS = {
     "about.p1": "I'm from Córdoba and studied Biology at the university there. In 2021 I moved to Munich and lived there for five years. I did the M.Sc. in Agricultural Biosciences at TUM, finishing in 2025, and stayed on until September 2026, when I came back to Spain. I now live in Madrid.",
     "about.p2": "In Munich I worked in four quite different groups: fungal biotechnology with Philipp Benz, plant genetics with Caroline Gutjahr, root-soil interaction with Mutez Ahmed and precision agriculture with Kang Yu. So I've done a bit of everything: CRISPR and cloning, phenotyping on plates, in the glasshouse and in the field, and a fair amount of data analysis in R and Python.",
     "about.p3": "What interests me most is how plants and fungi sense and take up compounds from their environment: cell-wall sugars, hormones, soil nutrients. Most of what I've done connects to that in one way or another.",
-    "about.p4": "Outside the lab, I love films.",
+    "about.p4": "Outside the lab I like films, sport and video games. I love cooking and I'm always up for anything cultural.",
 
     "work.title": "Research",
 
