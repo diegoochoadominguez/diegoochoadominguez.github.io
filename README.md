@@ -8,7 +8,6 @@ index.html              La página entera (estructura y textos en español)
 assets/styles.css       Todos los estilos
 assets/script.js        Selector de idioma y todos los textos en ES y EN
 assets/diego.jpg        Foto de la portada (recorte cuadrado, 760 × 760)
-assets/foto-original.jpg  La foto sin recortar, por si hay que rehacer el recorte
 assets/CV_Diego_Ochoa_ES.pdf  CV de una página en español
 assets/CV_Diego_Ochoa_EN.pdf  CV de una página en inglés
 ```
