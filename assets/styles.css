@@ -167,16 +167,8 @@ h2.sub{margin-top:3rem}
   font-size:.88rem;color:var(--tinta-suave);margin:0;
   font-variant-numeric:tabular-nums;
 }
-.problem{
-  color:var(--tinta-suave);border-left:3px solid var(--verde-claro);
-  padding-left:.95rem;margin-bottom:1rem;
-}
-.results{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
-.results li{position:relative;padding-left:1.4rem;font-size:.97rem}
-.results li::before{
-  content:"";position:absolute;left:.15rem;top:.62em;
-  width:6px;height:6px;border-radius:50%;background:var(--verde);
-}
+.card > p{font-size:.97rem;max-width:72ch;margin:0 0 .8em}
+.card > p:last-child{margin-bottom:0}
 
 /* ---------- Formación ---------- */
 .edu{display:grid;gap:1rem}
