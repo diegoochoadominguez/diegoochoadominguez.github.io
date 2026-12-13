@@ -114,35 +114,35 @@ var TEXTOS = {
     "about.title": "About me",
     "about.p1": "I'm from Córdoba and studied Biology at the university there. In 2021 I moved to Munich and lived there for five years. I did the M.Sc. in Agricultural Biosciences at TUM, finishing in 2025, and stayed on until September 2026, when I came back to Spain. I now live in Madrid.",
     "about.p2": "In Munich I worked in four quite different groups: fungal biotechnology with Philipp Benz, plant genetics with Caroline Gutjahr, root-soil interaction with Mutez Ahmed and precision agriculture with Kang Yu. So I've done a bit of everything: CRISPR and cloning, phenotyping on plates, in the glasshouse and in the field, and a fair amount of data analysis in R and Python.",
-    "about.p3": "What interests me most is how plants and fungi sense and move molecules from their surroundings: cell-wall sugars, hormones, soil nutrients. Most of what I've done connects to that in one way or another.",
-    "about.p4": "Outside the lab, I really like films.",
+    "about.p3": "What interests me most is how plants and fungi sense and take up compounds from their environment: cell-wall sugars, hormones, soil nutrients. Most of what I've done connects to that in one way or another.",
+    "about.p4": "Outside the lab, I love films.",
 
     "work.title": "Research",
 
     "work.tfm.title": "Metabolic engineering of <i>Aspergillus niger</i> for D-galacturonic acid production from agricultural waste",
     "work.tfm.meta": "Master's thesis · Fungal Biotechnology in Wood Science, TUM · with J. Philipp Benz and Elisabeth Tamayo · Jul 2024 – Mar 2025 · grade 1.6",
     "work.tfm.p1": "<i>A. niger</i> can use the pectin in agricultural waste, but it wasn't clear which transporters carry D-galacturonic acid into the cell. To find out, I made eight mutant strains with CRISPR/Cas9, including double mutants and a triple mutant of the <i>gat</i> transporters. I designed four new gRNAs, assembled around fifteen plasmids by Golden Gate and Gibson, transformed protoplasts and used 5-FOA counterselection.",
-    "work.tfm.p2": "I moved the sugar-uptake assay to 24-well plates with HPAEC-PAD measurement, which took it from several days to 30–60 minutes. I also prepared the RNA-seq samples. The bioinformatic analysis was done by a company, and from their results I made the plots and the interpretation: from 158 differentially expressed genes I got down to two candidate MFS transporters, whose structures I modelled with AlphaFold and compared with Foldseek. I also realised that the group's base strain had been misidentified (it was ΔgatB, not ΔgatA), so earlier experiments had to be reinterpreted.",
+    "work.tfm.p2": "I adapted the sugar-uptake assay to a 24-well format with HPAEC-PAD quantification, cutting it from several days to 30–60 minutes. I also prepared the RNA-seq samples. The bioinformatic analysis was done by a company; I made the plots and interpreted the results, narrowing 158 differentially expressed genes down to two candidate MFS transporters, whose structures I modelled with AlphaFold and compared with Foldseek. Along the way I realised that the group's base strain had been misidentified (it was ΔgatB, not ΔgatA), so earlier experiments had to be reinterpreted.",
 
     "work.hiwi.title": "Karrikins and root hairs in <i>Arabidopsis</i>",
     "work.hiwi.meta": "Research assistant · Plant Genetics, TUM · with Caroline Gutjahr · May 2022 – Mar 2023",
-    "work.hiwi.p1": "Alongside general lab support, I ran a project of my own on how karrikin signalling interacts with auxin and ethylene in root-hair formation. I worked with the <i>kai2</i>, <i>max2</i> and <i>smax1 smxl2</i> mutants under karrikin, auxin and ACC treatments at three potassium levels, and measured the phenotypes by confocal microscopy and Fiji.",
-    "work.hiwi.p2": "I also genotyped in 96-well plates, crossed lines to get a triple mutant the group needed, and helped with the mycorrhiza experiments in <i>Lotus japonicus</i>: hairy roots with <i>A. rhizogenes</i>, inoculation, staining and quantifying colonisation.",
+    "work.hiwi.p1": "Alongside general lab support, I ran a project of my own on how karrikin signalling interacts with auxin and ethylene in root-hair formation. I worked with the <i>kai2</i>, <i>max2</i> and <i>smax1 smxl2</i> mutants under karrikin, auxin and ACC treatments at three potassium levels, and quantified the phenotypes with confocal microscopy and Fiji.",
+    "work.hiwi.p2": "I also genotyped in 96-well plates, crossed lines to get a triple mutant the group needed, and helped with the mycorrhiza experiments in <i>Lotus japonicus</i>: hairy roots with <i>A. rhizogenes</i>, inoculation, staining and quantification of colonisation.",
 
     "work.root.title": "Drought in maize and sunflower",
     "work.root.meta": "Research project · Root-Soil Interaction, TUM · with Mutez A. Ahmed and Mohanned Abdalla · Jul – Sep 2022 · grade 1.3",
     "work.root.p1": "Maize and sunflower respond to drought differently (one is isohydric, the other anisohydric), and the project compared that response in two soil types. I designed and ran the experiment on my own, from preparing the substrates to harvesting the roots.",
-    "work.root.p2": "I tracked soil moisture with TEROS 10 and TEROS 21 sensors and transpiration with continuously logging balances, and every 48 h measured the plants with a Scholander chamber, a porometer and SPAD. I also took samples for ABA measurement. Then I cleaned and analysed the data in R and wrote the report.",
+    "work.root.p2": "I tracked soil moisture with TEROS 10 and TEROS 21 sensors and transpiration with continuously logging balances, and every 48 h measured the plants with a Scholander chamber, a porometer and SPAD. I also took samples for ABA analysis. Then I cleaned and analysed the data in R and wrote the report.",
 
     "work.smart.title": "Drone-measured canopy height as a proxy for wheat biomass",
     "work.smart.meta": "Research project · Precision Agriculture, TUM · with Kang Yu · Feb – Jun 2024 · grade 1.3",
     "work.smart.p1": "If canopy height measured from a drone can predict biomass, a whole field can be phenotyped without cutting plants. We tested this as a team of five on 216 plots of winter wheat (18 varieties and 3 nitrogen rates). I collected field data: height, SPAD, chlorophyll with Dualex, fresh and dry biomass and senescence.",
-    "work.smart.p2": "Drone height correlated with the field measurement (r up to 0.78) and SPAD with biomass (r ≈ 0.90). On top of that, 120 kg N/ha yielded as much as 180, a third less fertiliser. I did the statistical analysis with the rest of the team and wrote the methods and conclusions of the report.",
+    "work.smart.p2": "Drone-derived height correlated with height measured in the field (r up to 0.78), and SPAD with biomass (r ≈ 0.90). We also found that 120 kg N/ha gave the same yield as 180 kg N/ha, a third less fertiliser. I did the statistical analysis with the rest of the team and wrote the methods and conclusions of the report.",
 
     "work.uco.title": "A ureide-metabolism enzyme in <i>E. coli</i>",
     "work.uco.meta": "Undergraduate research student and final-year thesis · Plant Physiology, University of Córdoba · with Alfonso Muñoz and G. Gálvez · 2019 – 2020",
-    "work.uco.p1": "The group was studying an alternative route for ureide use in plants, which needed <i>Arabidopsis</i> ureidoglycine aminohydrolase produced in <i>E. coli</i>. I amplified the gene from leaf cDNA, cloned it by Gateway into a His-tagged expression vector (checking each step by colony PCR, restriction digest and sequencing), induced expression with IPTG and detected the 37 kDa protein by SDS-PAGE, Coomassie staining and anti-His Western blot.",
-    "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis, funded by a Fundación Torres Gutiérrez grant, ended up as a scientific-technical proposal and got a 9.4/10.",
+    "work.uco.p1": "The group was studying an alternative route for ureide use in plants, which required producing <i>Arabidopsis</i> ureidoglycine aminohydrolase in <i>E. coli</i>. I amplified the gene from leaf cDNA, cloned it by Gateway into a His-tagged expression vector (checking each step by colony PCR, restriction digest and sequencing), induced expression with IPTG and detected the 37 kDa protein by SDS-PAGE, Coomassie staining and anti-His Western blot.",
+    "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis, funded by a Fundación Torres Gutiérrez grant, ended up as a scientific-technical proposal and was graded 9.4/10.",
 
     "edu.title": "Education",
     "edu.msc.title": "M.Sc. Agricultural Biosciences",
@@ -162,13 +162,13 @@ var TEXTOS = {
 
     "beyond.title": "Outside the lab",
     "beyond.teach.title": "Teaching",
-    "beyond.teach.body": "In 2024 I helped teach TUM's <i>Practical Course of Fungal Genetics</i>: explaining techniques to master's students, working with them at the bench and going through the results together. Before that I spent four years coaching debate and public speaking for university and secondary-school students in Córdoba, and as a volunteer at the city's prison.",
+    "beyond.teach.body": "In 2024 I helped teach TUM's <i>Practical Course of Fungal Genetics</i>: explaining techniques to master's students, working with them at the bench and going through the results together. Before that I spent four years coaching debate and public speaking for university and secondary-school students in Córdoba, and volunteered to do the same at the city's prison.",
     "beyond.debate.title": "Debating",
-    "beyond.debate.body": "My team was runner-up at the 6th «Séneca» National Debating Tournament (2017), and in 2016 I competed at the World Universities Debating Championship in Spanish. I was also a student collaborator at the University of Córdoba's debating society.",
+    "beyond.debate.body": "My team was runner-up at the 6th “Séneca” National Debating Tournament (2017), and in 2016 I competed at the World Universities Debating Championship in Spanish. I was also a student collaborator at the University of Córdoba's debating society.",
     "beyond.rep.title": "Student representation",
     "beyond.rep.body": "I was president of the Student Council of the Faculty of Sciences at the University of Córdoba in 2016/17, after a year as vice-president.",
     "beyond.outreach.title": "Science outreach",
-    "beyond.outreach.body": "In 2019 I won the Biology prize at «La Tabla Periódica es mía», the Faculty of Sciences' science-monologue competition. I've also given the occasional interview on Cadena SER and Paradigma Radio about chemophobia and about science and debating.",
+    "beyond.outreach.body": "In 2019 I won the Biology prize at “La Tabla Periódica es mía”, the Faculty of Sciences' science-monologue competition. I've also given the occasional interview on Cadena SER and Paradigma Radio about chemophobia and about science and debating.",
 
     "contact.title": "Contact",
     "contact.body": "I'm looking for a PhD position or an R&amp;D job in plant or fungal molecular biology, biotechnology or data analysis, ideally in Madrid. I'm most interested in projects with a practical or industrial application. If you have a position or a project I might fit into, please get in touch."
