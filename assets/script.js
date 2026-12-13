@@ -63,7 +63,7 @@ var TEXTOS = {
     "work.smart.meta": "Precision Agriculture, TUM · Prof. Kang Yu · feb – jun 2024 · nota 1,3",
     "work.smart.problem": "Si la altura de la cubierta medida desde un dron predice la biomasa, se puede fenotipar un campo entero sin cortarlo. Lo probamos en <b>216 parcelas</b> de trigo de invierno: 18 variedades por 3 dosis de nitrógeno.",
     "work.smart.r1": "Tomé datos de campo —altura, SPAD, clorofila con Dualex, biomasa fresca y seca, senescencia— en un equipo de cinco personas.",
-    "work.smart.r2": "La altura estimada por dron se correlacionó con la medida en campo (r hasta 0,78) y el SPAD con la biomasa (r ≈ 0,90); <b>120 kg N/ha rindieron igual que 180</b>, es decir, fertilizante de menos.",
+    "work.smart.r2": "La altura estimada por dron se correlacionó con la medida en campo (r hasta 0,78) y el SPAD con la biomasa (r ≈ 0,90); <b>120 kg N/ha rindieron igual que 180</b>, es decir, un tercio menos de fertilizante.",
     "work.smart.r3": "Hice el análisis estadístico con el equipo y redacté los métodos y las conclusiones del informe.",
 
     "work.uco.title": "Expresión de una enzima del metabolismo del nitrógeno — Alumno Interno",
@@ -87,7 +87,7 @@ var TEXTOS = {
     "skills.data.title": "Datos",
     "skills.data.body": "R (ANOVA, modelos lineales y mixtos, regresión) · Python · Fiji/ImageJ · interpretación de RNA-seq y expresión diferencial · Benchling, BLAST, AlphaFold, Foldseek · LaTeX",
     "skills.lang.title": "Idiomas",
-    "skills.lang.body": "Español nativo · inglés C1 (IELTS Academic 7,0; máster y cinco años de trabajo en inglés) · alemán A2 · chino A1",
+    "skills.lang.body": "Español nativo · inglés C1 (IELTS Academic 7,0; máster y cuatro años de trabajo en inglés) · alemán A2 · chino A1",
 
     "beyond.title": "Más allá del laboratorio",
     "beyond.teach.title": "Docencia",
@@ -156,7 +156,7 @@ var TEXTOS = {
     "work.smart.meta": "Precision Agriculture, TUM · Prof. Kang Yu · Feb – Jun 2024 · grade 1.3",
     "work.smart.problem": "If canopy height measured from a drone predicts biomass, a whole field can be phenotyped without cutting it. We tested this across <b>216 plots</b> of winter wheat: 18 varieties by 3 nitrogen rates.",
     "work.smart.r1": "Collected field data — height, SPAD, chlorophyll with Dualex, fresh and dry biomass, senescence — in a team of five.",
-    "work.smart.r2": "Drone-estimated height correlated with the field measurement (r up to 0.78) and SPAD with biomass (r ≈ 0.90); <b>120 kg N/ha yielded as much as 180</b>, meaning fertiliser saved.",
+    "work.smart.r2": "Drone-estimated height correlated with the field measurement (r up to 0.78) and SPAD with biomass (r ≈ 0.90); <b>120 kg N/ha yielded as much as 180</b>, a third less fertiliser.",
     "work.smart.r3": "Did the statistical analysis with the team and wrote the methods and conclusions of the report.",
 
     "work.uco.title": "Expression of a nitrogen-metabolism enzyme — Undergraduate research student",
@@ -180,7 +180,7 @@ var TEXTOS = {
     "skills.data.title": "Data",
     "skills.data.body": "R (ANOVA, linear and mixed models, regression) · Python · Fiji/ImageJ · RNA-seq and differential expression interpretation · Benchling, BLAST, AlphaFold, Foldseek · LaTeX",
     "skills.lang.title": "Languages",
-    "skills.lang.body": "Spanish native · English C1 (IELTS Academic 7.0; master's degree and five years of work in English) · German A2 · Chinese A1",
+    "skills.lang.body": "Spanish native · English C1 (IELTS Academic 7.0; master's degree and four years of work in English) · German A2 · Chinese A1",
 
     "beyond.title": "Beyond the lab",
     "beyond.teach.title": "Teaching",
