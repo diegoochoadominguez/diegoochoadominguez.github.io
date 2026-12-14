@@ -49,8 +49,8 @@ var TEXTOS = {
     "work.hiwi.title": "Karrikinas y pelos radiculares en <i>Arabidopsis</i>",
     "work.hiwi.meta": "Asistente de investigación · Plant Genetics, TUM · con <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> · may 2022 – mar 2023",
     "work.hiwi.sum": "Llevé un proyecto propio sobre cómo interactúan las karrikinas con la auxina y el etileno en la formación de pelos radiculares de <i>Arabidopsis</i>, y crucé líneas hasta conseguir un triple mutante que el grupo necesitaba.",
-    "work.hiwi.fig": "Raíz teñida para ver la colonización por el hongo",
-    "work.hiwi.alt": "Raíz teñida vista al microscopio",
+    "work.hiwi.fig": "Raíz de <i>Lotus japonicus</i> teñida con tinta: en azul, el hongo micorrícico",
+    "work.hiwi.alt": "Raíz de Lotus japonicus teñida con tinta, vista al microscopio",
     "work.hiwi.p1": "Además del trabajo de apoyo en el laboratorio, llevé un proyecto propio sobre cómo se cruza la señalización por karrikinas con la de auxina y etileno en la formación de pelos radiculares. Trabajé con los mutantes <i>kai2</i>, <i>max2</i> y <i>smax1 smxl2</i>, con tratamientos de karrikina, auxina y ACC a tres niveles de potasio, y medí los fenotipos con microscopía confocal y Fiji.",
     "work.hiwi.p2": "También genotipé en placas de 96 pocillos, crucé líneas hasta conseguir un triple mutante que el grupo necesitaba y ayudé en los experimentos de micorrizas con <i>Lotus japonicus</i>: raíces pilosas con <i>A. rhizogenes</i>, inoculación, tinción y cuantificación de la colonización.",
 
@@ -65,8 +65,8 @@ var TEXTOS = {
     "work.smart.title": "Altura de cubierta con dron para estimar biomasa en trigo",
     "work.smart.meta": "Proyecto de investigación · <a href=\"https://www.lse.ls.tum.de/en/pag/\" target=\"_blank\" rel=\"noopener\">Precision Agriculture</a>, TUM · con Kang Yu · feb – jun 2024 · nota 1,3",
     "work.smart.sum": "En un equipo de cinco probamos en 216 parcelas de trigo si la altura de la cubierta medida con dron sirve para estimar la biomasa. Además vimos que 120 kg N/ha rendían igual que 180.",
-    "work.smart.fig": "Vuelo del dron sobre los ensayos de trigo",
-    "work.smart.alt": "Dron volando sobre parcelas de trigo",
+    "work.smart.fig": "Parcelas de trigo del ensayo",
+    "work.smart.alt": "Parcelas de trigo del ensayo en el campo",
     "work.smart.p1": "Si la altura de la cubierta medida con dron sirve para estimar la biomasa, se puede fenotipar un campo entero sin cortar plantas. Lo probamos en un equipo de cinco, en 216 parcelas de trigo de invierno (18 variedades y 3 dosis de nitrógeno). Yo tomé datos de campo: altura, SPAD, clorofila con Dualex, biomasa fresca y seca y senescencia.",
     "work.smart.p2": "La altura del dron se correlacionó con la medida en campo (r de hasta 0,78) y el SPAD con la biomasa (r ≈ 0,90). Además, 120 kg N/ha rindieron igual que 180, un tercio menos de fertilizante. Hice el análisis estadístico con el resto del equipo y escribí los métodos y las conclusiones del informe.",
 
@@ -145,8 +145,8 @@ var TEXTOS = {
     "work.hiwi.title": "Karrikins and root hairs in <i>Arabidopsis</i>",
     "work.hiwi.meta": "Research assistant · Plant Genetics, TUM · with <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> · May 2022 – Mar 2023",
     "work.hiwi.sum": "I ran my own project on how karrikin signalling interacts with auxin and ethylene in <i>Arabidopsis</i> root-hair formation, and crossed lines to get a triple mutant the group needed.",
-    "work.hiwi.fig": "Root stained to show fungal colonisation",
-    "work.hiwi.alt": "Stained root under the microscope",
+    "work.hiwi.fig": "Ink-stained <i>Lotus japonicus</i> root: the mycorrhizal fungus shows in blue",
+    "work.hiwi.alt": "Ink-stained Lotus japonicus root under the microscope",
     "work.hiwi.p1": "Alongside general lab support, I ran a project of my own on how karrikin signalling interacts with auxin and ethylene in root-hair formation. I worked with the <i>kai2</i>, <i>max2</i> and <i>smax1 smxl2</i> mutants under karrikin, auxin and ACC treatments at three potassium levels, and quantified the phenotypes with confocal microscopy and Fiji.",
     "work.hiwi.p2": "I also genotyped in 96-well plates, crossed lines to get a triple mutant the group needed, and helped with the mycorrhiza experiments in <i>Lotus japonicus</i>: hairy roots with <i>A. rhizogenes</i>, inoculation, staining and quantification of colonisation.",
 
@@ -161,8 +161,8 @@ var TEXTOS = {
     "work.smart.title": "Drone-measured canopy height as a proxy for wheat biomass",
     "work.smart.meta": "Research project · <a href=\"https://www.lse.ls.tum.de/en/pag/\" target=\"_blank\" rel=\"noopener\">Precision Agriculture</a>, TUM · with Kang Yu · Feb – Jun 2024 · grade 1.3",
     "work.smart.sum": "As a team of five, we tested on 216 wheat plots whether drone-measured canopy height can be used to estimate biomass. We also found that 120 kg N/ha gave the same yield as 180.",
-    "work.smart.fig": "Drone flight over the wheat trials",
-    "work.smart.alt": "Drone flying over wheat plots",
+    "work.smart.fig": "Wheat plots in the trial",
+    "work.smart.alt": "Wheat plots in the field trial",
     "work.smart.p1": "If canopy height measured from a drone can predict biomass, a whole field can be phenotyped without cutting plants. We tested this as a team of five on 216 plots of winter wheat (18 varieties and 3 nitrogen rates). I collected field data: height, SPAD, chlorophyll with Dualex, fresh and dry biomass and senescence.",
     "work.smart.p2": "Drone-derived height correlated with height measured in the field (r up to 0.78), and SPAD with biomass (r ≈ 0.90). We also found that 120 kg N/ha gave the same yield as 180 kg N/ha, a third less fertiliser. I did the statistical analysis with the rest of the team and wrote the methods and conclusions of the report.",
 
