@@ -170,6 +170,15 @@ h2.sub{margin-top:3rem}
 }
 .card > p{font-size:.97rem;max-width:72ch;margin:0 0 .8em}
 .card > p:last-child{margin-bottom:0}
+.card details{margin-top:.2rem}
+.card details > p{font-size:.95rem;max-width:72ch;margin:.7em 0 0;color:var(--tinta-suave)}
+.card summary{cursor:pointer;display:inline-flex;align-items:center;gap:.4em;font-size:.88rem;font-weight:600;color:var(--verde);list-style:none;user-select:none}
+.card summary::-webkit-details-marker{display:none}
+.card summary::before{content:"";width:.45em;height:.45em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.card details[open] > summary::before{transform:rotate(45deg)}
+.card summary:hover{text-decoration:underline}
+.card summary:focus-visible{outline:2px solid var(--verde);outline-offset:3px;border-radius:3px}
+@media print{.card summary{display:none}}
 
 /* ---------- Formación ---------- */
 .edu{display:grid;gap:1rem}
