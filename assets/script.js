@@ -41,24 +41,32 @@ var TEXTOS = {
     "work.tfm.title": "Ingeniería metabólica de <i>Aspergillus niger</i> para producir ácido D-galacturónico a partir de residuos agrícolas",
     "work.tfm.meta": "Trabajo Fin de Máster · <a href=\"https://www.lse.ls.tum.de/en/fungbio/\" target=\"_blank\" rel=\"noopener\">Fungal Biotechnology in Wood Science</a>, TUM · con J. Philipp Benz y Elisabeth Tamayo · jul 2024 – mar 2025 · nota 1,6",
     "work.tfm.sum": "Para mi TFM hice ocho cepas mutantes de <i>Aspergillus niger</i> con CRISPR/Cas9 para averiguar qué transportadores meten el ácido D-galacturónico en la célula, y reduje el ensayo de captación de varios días a 30–60 minutos.",
+    "work.tfm.fig": "<i>Aspergillus niger</i> esporulando en placa",
+    "work.tfm.alt": "Aspergillus niger esporulando en una placa Petri",
     "work.tfm.p1": "<i>A. niger</i> puede aprovechar la pectina de los residuos agrícolas, pero no estaba claro qué transportadores meten el ácido D-galacturónico en la célula. Para averiguarlo hice ocho cepas mutantes con CRISPR/Cas9, entre ellas dobles mutantes y un triple mutante de los transportadores <i>gat</i>. Diseñé cuatro gRNAs nuevos, monté unos quince plásmidos por Golden Gate y Gibson, transformé protoplastos y usé contraselección con 5-FOA.",
     "work.tfm.p2": "Adapté el ensayo de captación de azúcares a placas de 24 pocillos con medida por HPAEC-PAD, y pasó de durar varios días a 30–60 minutos. También preparé las muestras de RNA-seq. El análisis bioinformático lo hizo una empresa, y a partir de sus resultados hice los gráficos y la interpretación: de 158 genes diferencialmente expresados llegué a dos transportadores MFS candidatos, cuya estructura modelé con AlphaFold y comparé con Foldseek. Además me di cuenta de que la cepa base del grupo estaba mal identificada (era ΔgatB y no ΔgatA), así que hubo que reinterpretar experimentos anteriores.",
 
     "work.hiwi.title": "Karrikinas y pelos radiculares en <i>Arabidopsis</i>",
-    "work.hiwi.meta": "Asistente de investigación · Plant Genetics, TUM · con <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> ·may 2022 – mar 2023",
+    "work.hiwi.meta": "Asistente de investigación · Plant Genetics, TUM · con <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> · may 2022 – mar 2023",
     "work.hiwi.sum": "Llevé un proyecto propio sobre cómo interactúan las karrikinas con la auxina y el etileno en la formación de pelos radiculares de <i>Arabidopsis</i>, y crucé líneas hasta conseguir un triple mutante que el grupo necesitaba.",
+    "work.hiwi.fig": "Raíz teñida para ver la colonización por el hongo",
+    "work.hiwi.alt": "Raíz teñida vista al microscopio",
     "work.hiwi.p1": "Además del trabajo de apoyo en el laboratorio, llevé un proyecto propio sobre cómo se cruza la señalización por karrikinas con la de auxina y etileno en la formación de pelos radiculares. Trabajé con los mutantes <i>kai2</i>, <i>max2</i> y <i>smax1 smxl2</i>, con tratamientos de karrikina, auxina y ACC a tres niveles de potasio, y medí los fenotipos con microscopía confocal y Fiji.",
     "work.hiwi.p2": "También genotipé en placas de 96 pocillos, crucé líneas hasta conseguir un triple mutante que el grupo necesitaba y ayudé en los experimentos de micorrizas con <i>Lotus japonicus</i>: raíces pilosas con <i>A. rhizogenes</i>, inoculación, tinción y cuantificación de la colonización.",
 
     "work.root.title": "Sequía en maíz y girasol",
     "work.root.meta": "Proyecto de investigación · <a href=\"https://www.mls.ls.tum.de/en/rsi/\" target=\"_blank\" rel=\"noopener\">Root-Soil Interaction</a>, TUM · con Mutez A. Ahmed y Mohanned Abdalla · jul – sep 2022 · nota 1,3",
     "work.root.sum": "Diseñé y llevé yo solo un ensayo de sequía en maíz y girasol, dos especies que responden de forma distinta a la falta de agua, en dos tipos de suelo.",
+    "work.root.fig": "Maíz y girasol sobre balanzas en la cámara de crecimiento",
+    "work.root.alt": "Macetas de maíz y girasol sobre balanzas en una cámara de crecimiento",
     "work.root.p1": "El maíz y el girasol responden a la sequía de forma distinta (uno es isohídrico y el otro anisohídrico), y el proyecto comparaba esa respuesta en dos tipos de suelo. Diseñé y llevé el ensayo yo solo, desde preparar los sustratos hasta cosechar las raíces.",
     "work.root.p2": "Seguí la humedad del suelo con sensores TEROS 10 y TEROS 21 y la transpiración con balanzas de registro continuo, y cada 48 h medía las plantas con cámara de Scholander, porómetro y SPAD. También tomé muestras para medir ABA. Después limpié y analicé los datos en R y escribí el informe.",
 
     "work.smart.title": "Altura de cubierta con dron para estimar biomasa en trigo",
     "work.smart.meta": "Proyecto de investigación · <a href=\"https://www.lse.ls.tum.de/en/pag/\" target=\"_blank\" rel=\"noopener\">Precision Agriculture</a>, TUM · con Kang Yu · feb – jun 2024 · nota 1,3",
     "work.smart.sum": "En un equipo de cinco probamos en 216 parcelas de trigo si la altura de la cubierta medida con dron sirve para estimar la biomasa. Además vimos que 120 kg N/ha rendían igual que 180.",
+    "work.smart.fig": "Vuelo del dron sobre los ensayos de trigo",
+    "work.smart.alt": "Dron volando sobre parcelas de trigo",
     "work.smart.p1": "Si la altura de la cubierta medida con dron sirve para estimar la biomasa, se puede fenotipar un campo entero sin cortar plantas. Lo probamos en un equipo de cinco, en 216 parcelas de trigo de invierno (18 variedades y 3 dosis de nitrógeno). Yo tomé datos de campo: altura, SPAD, clorofila con Dualex, biomasa fresca y seca y senescencia.",
     "work.smart.p2": "La altura del dron se correlacionó con la medida en campo (r de hasta 0,78) y el SPAD con la biomasa (r ≈ 0,90). Además, 120 kg N/ha rindieron igual que 180, un tercio menos de fertilizante. Hice el análisis estadístico con el resto del equipo y escribí los métodos y las conclusiones del informe.",
 
@@ -129,24 +137,32 @@ var TEXTOS = {
     "work.tfm.title": "Metabolic engineering of <i>Aspergillus niger</i> for D-galacturonic acid production from agricultural waste",
     "work.tfm.meta": "Master's thesis · <a href=\"https://www.lse.ls.tum.de/en/fungbio/\" target=\"_blank\" rel=\"noopener\">Fungal Biotechnology in Wood Science</a>, TUM · with J. Philipp Benz and Elisabeth Tamayo · Jul 2024 – Mar 2025 · grade 1.6",
     "work.tfm.sum": "For my master's thesis I made eight <i>Aspergillus niger</i> mutant strains with CRISPR/Cas9 to find out which transporters carry D-galacturonic acid into the cell, and cut the uptake assay from several days to 30–60 minutes.",
+    "work.tfm.fig": "<i>Aspergillus niger</i> sporulating on a plate",
+    "work.tfm.alt": "Aspergillus niger sporulating on a Petri dish",
     "work.tfm.p1": "<i>A. niger</i> can use the pectin in agricultural waste, but it wasn't clear which transporters carry D-galacturonic acid into the cell. To find out, I made eight mutant strains with CRISPR/Cas9, including double mutants and a triple mutant of the <i>gat</i> transporters. I designed four new gRNAs, assembled around fifteen plasmids by Golden Gate and Gibson, transformed protoplasts and used 5-FOA counterselection.",
     "work.tfm.p2": "I adapted the sugar-uptake assay to a 24-well format with HPAEC-PAD quantification, cutting it from several days to 30–60 minutes. I also prepared the RNA-seq samples. The bioinformatic analysis was done by a company; I made the plots and interpreted the results, narrowing 158 differentially expressed genes down to two candidate MFS transporters, whose structures I modelled with AlphaFold and compared with Foldseek. Along the way I realised that the group's base strain had been misidentified (it was ΔgatB, not ΔgatA), so earlier experiments had to be reinterpreted.",
 
     "work.hiwi.title": "Karrikins and root hairs in <i>Arabidopsis</i>",
-    "work.hiwi.meta": "Research assistant · Plant Genetics, TUM · with <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> ·May 2022 – Mar 2023",
+    "work.hiwi.meta": "Research assistant · Plant Genetics, TUM · with <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> · May 2022 – Mar 2023",
     "work.hiwi.sum": "I ran my own project on how karrikin signalling interacts with auxin and ethylene in <i>Arabidopsis</i> root-hair formation, and crossed lines to get a triple mutant the group needed.",
+    "work.hiwi.fig": "Root stained to show fungal colonisation",
+    "work.hiwi.alt": "Stained root under the microscope",
     "work.hiwi.p1": "Alongside general lab support, I ran a project of my own on how karrikin signalling interacts with auxin and ethylene in root-hair formation. I worked with the <i>kai2</i>, <i>max2</i> and <i>smax1 smxl2</i> mutants under karrikin, auxin and ACC treatments at three potassium levels, and quantified the phenotypes with confocal microscopy and Fiji.",
     "work.hiwi.p2": "I also genotyped in 96-well plates, crossed lines to get a triple mutant the group needed, and helped with the mycorrhiza experiments in <i>Lotus japonicus</i>: hairy roots with <i>A. rhizogenes</i>, inoculation, staining and quantification of colonisation.",
 
     "work.root.title": "Drought in maize and sunflower",
     "work.root.meta": "Research project · <a href=\"https://www.mls.ls.tum.de/en/rsi/\" target=\"_blank\" rel=\"noopener\">Root-Soil Interaction</a>, TUM · with Mutez A. Ahmed and Mohanned Abdalla · Jul – Sep 2022 · grade 1.3",
     "work.root.sum": "I designed and ran, on my own, a drought experiment on maize and sunflower, two species that respond differently to water shortage, in two soil types.",
+    "work.root.fig": "Maize and sunflower on balances in the growth chamber",
+    "work.root.alt": "Maize and sunflower pots on balances in a growth chamber",
     "work.root.p1": "Maize and sunflower respond to drought differently (one is isohydric, the other anisohydric), and the project compared that response in two soil types. I designed and ran the experiment on my own, from preparing the substrates to harvesting the roots.",
     "work.root.p2": "I tracked soil moisture with TEROS 10 and TEROS 21 sensors and transpiration with continuously logging balances, and every 48 h measured the plants with a Scholander chamber, a porometer and SPAD. I also took samples for ABA analysis. Then I cleaned and analysed the data in R and wrote the report.",
 
     "work.smart.title": "Drone-measured canopy height as a proxy for wheat biomass",
     "work.smart.meta": "Research project · <a href=\"https://www.lse.ls.tum.de/en/pag/\" target=\"_blank\" rel=\"noopener\">Precision Agriculture</a>, TUM · with Kang Yu · Feb – Jun 2024 · grade 1.3",
     "work.smart.sum": "As a team of five, we tested on 216 wheat plots whether drone-measured canopy height can be used to estimate biomass. We also found that 120 kg N/ha gave the same yield as 180.",
+    "work.smart.fig": "Drone flight over the wheat trials",
+    "work.smart.alt": "Drone flying over wheat plots",
     "work.smart.p1": "If canopy height measured from a drone can predict biomass, a whole field can be phenotyped without cutting plants. We tested this as a team of five on 216 plots of winter wheat (18 varieties and 3 nitrogen rates). I collected field data: height, SPAD, chlorophyll with Dualex, fresh and dry biomass and senescence.",
     "work.smart.p2": "Drone-derived height correlated with height measured in the field (r up to 0.78), and SPAD with biomass (r ≈ 0.90). We also found that 120 kg N/ha gave the same yield as 180 kg N/ha, a third less fertiliser. I did the statistical analysis with the rest of the team and wrote the methods and conclusions of the report.",
 
@@ -206,6 +222,12 @@ function aplicarIdioma(lang){
   document.querySelectorAll("[data-i18n-title]").forEach(function(el){
     var clave = el.getAttribute("data-i18n-title");
     if (t[clave] !== undefined) { el.setAttribute("title", t[clave]); }
+  });
+
+  // Textos alternativos de las imágenes
+  document.querySelectorAll("[data-i18n-alt]").forEach(function(el){
+    var clave = el.getAttribute("data-i18n-alt");
+    if (t[clave] !== undefined) { el.setAttribute("alt", t[clave]); }
   });
 
   // Etiquetas meta (descripción y Open Graph)
