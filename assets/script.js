@@ -37,6 +37,7 @@ var TEXTOS = {
 
     "work.title": "Investigación",
     "work.more": "Más detalles",
+    "work.photo": "Foto propia",
 
     "work.tfm.title": "Ingeniería metabólica de <i>Aspergillus niger</i> para producir ácido D-galacturónico a partir de residuos agrícolas",
     "work.tfm.meta": "Trabajo Fin de Máster · <a href=\"https://www.lse.ls.tum.de/en/fungbio/\" target=\"_blank\" rel=\"noopener\">Fungal Biotechnology in Wood Science</a>, TUM · con J. Philipp Benz y Elisabeth Tamayo · jul 2024 – mar 2025 · nota 1,6",
@@ -73,6 +74,8 @@ var TEXTOS = {
     "work.uco.title": "Una enzima del metabolismo de ureidos en <i>E. coli</i>",
     "work.uco.meta": "Alumno interno y TFG · <a href=\"https://www.uco.es/botanica/\" target=\"_blank\" rel=\"noopener\">Fisiología Vegetal</a>, Universidad de Córdoba · con Alfonso Muñoz y G. Gálvez · 2019 – 2020",
     "work.uco.sum": "Cloné una enzima del metabolismo de ureidos de <i>Arabidopsis</i>, la expresé en <i>E. coli</i> y la detecté por Western blot. Cuando la COVID-19 cerró los laboratorios, el TFG acabó siendo una propuesta científico-técnica (9,4).",
+    "work.uco.fig": "Electroforesis de proteínas (SDS-PAGE) antes del Western blot",
+    "work.uco.alt": "Cubeta de electroforesis de proteínas con los cables conectados",
     "work.uco.p1": "El grupo estudiaba una ruta alternativa de uso de los ureidos en la planta, y para eso hacía falta producir en <i>E. coli</i> la ureidoglicina aminohidrolasa de <i>Arabidopsis</i>. Amplifiqué el gen desde cDNA de hoja, lo cloné por Gateway en un vector de expresión con cola de histidinas (comprobando cada paso por PCR de colonia, digestión y secuenciación), induje la expresión con IPTG y detecté la proteína de 37 kDa por SDS-PAGE, Coomassie y Western blot anti-His.",
     "work.uco.p2": "Ya había diseñado la purificación y los ensayos de actividad cuando la COVID-19 cerró los laboratorios. El TFG, que hice con una beca de la Fundación Torres Gutiérrez, acabó siendo una propuesta científico-técnica, y saqué un 9,4.",
 
@@ -133,6 +136,7 @@ var TEXTOS = {
 
     "work.title": "Research",
     "work.more": "More details",
+    "work.photo": "Photo: my own",
 
     "work.tfm.title": "Metabolic engineering of <i>Aspergillus niger</i> for D-galacturonic acid production from agricultural waste",
     "work.tfm.meta": "Master's thesis · <a href=\"https://www.lse.ls.tum.de/en/fungbio/\" target=\"_blank\" rel=\"noopener\">Fungal Biotechnology in Wood Science</a>, TUM · with J. Philipp Benz and Elisabeth Tamayo · Jul 2024 – Mar 2025 · grade 1.6",
@@ -169,6 +173,8 @@ var TEXTOS = {
     "work.uco.title": "A ureide-metabolism enzyme in <i>E. coli</i>",
     "work.uco.meta": "Undergraduate research student and final-year thesis · <a href=\"https://www.uco.es/botanica/\" target=\"_blank\" rel=\"noopener\">Plant Physiology</a>, University of Córdoba · with Alfonso Muñoz and G. Gálvez · 2019 – 2020",
     "work.uco.sum": "I cloned an <i>Arabidopsis</i> ureide-metabolism enzyme, expressed it in <i>E. coli</i> and detected it by Western blot. When COVID-19 closed the labs, the thesis became a scientific-technical proposal (9.4/10).",
+    "work.uco.fig": "Protein electrophoresis (SDS-PAGE) before the Western blot",
+    "work.uco.alt": "Protein electrophoresis tank with the leads connected",
     "work.uco.p1": "The group was studying an alternative route for ureide use in plants, which required producing <i>Arabidopsis</i> ureidoglycine aminohydrolase in <i>E. coli</i>. I amplified the gene from leaf cDNA, cloned it by Gateway into a His-tagged expression vector (checking each step by colony PCR, restriction digest and sequencing), induced expression with IPTG and detected the 37 kDa protein by SDS-PAGE, Coomassie staining and anti-His Western blot.",
     "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis, funded by a Fundación Torres Gutiérrez grant, ended up as a scientific-technical proposal and was graded 9.4/10.",
 
