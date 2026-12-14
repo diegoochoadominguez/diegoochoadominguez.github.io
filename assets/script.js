@@ -50,8 +50,8 @@ var TEXTOS = {
     "work.hiwi.title": "Karrikinas y pelos radiculares en <i>Arabidopsis</i>",
     "work.hiwi.meta": "Asistente de investigación · Plant Genetics, TUM · con <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> · may 2022 – mar 2023",
     "work.hiwi.sum": "Llevé un proyecto propio sobre cómo interactúan las karrikinas con la auxina y el etileno en la formación de pelos radiculares de <i>Arabidopsis</i>, y crucé líneas hasta conseguir un triple mutante que el grupo necesitaba.",
-    "work.hiwi.fig": "Raíz de <i>Lotus japonicus</i> teñida con tinta: en azul, el hongo micorrícico",
-    "work.hiwi.alt": "Raíz de Lotus japonicus teñida con tinta, vista al microscopio",
+    "work.hiwi.fig": "Raíz de <i>Lotus japonicus</i> inoculada con rizobios: en azul, la infección y los nódulos en formación",
+    "work.hiwi.alt": "Raíz de Lotus japonicus inoculada con rizobios, vista al microscopio",
     "work.hiwi.p1": "Además del trabajo de apoyo en el laboratorio, llevé un proyecto propio sobre cómo se cruza la señalización por karrikinas con la de auxina y etileno en la formación de pelos radiculares. Trabajé con los mutantes <i>kai2</i>, <i>max2</i> y <i>smax1 smxl2</i>, con tratamientos de karrikina, auxina y ACC a tres niveles de potasio, y medí los fenotipos con microscopía confocal y Fiji.",
     "work.hiwi.p2": "También genotipé en placas de 96 pocillos, crucé líneas hasta conseguir un triple mutante que el grupo necesitaba y ayudé en los experimentos de micorrizas con <i>Lotus japonicus</i>: raíces pilosas con <i>A. rhizogenes</i>, inoculación, tinción y cuantificación de la colonización.",
 
@@ -149,8 +149,8 @@ var TEXTOS = {
     "work.hiwi.title": "Karrikins and root hairs in <i>Arabidopsis</i>",
     "work.hiwi.meta": "Research assistant · Plant Genetics, TUM · with <a href=\"https://www.mpimp-golm.mpg.de/2728359/caroline-gutjahr\" target=\"_blank\" rel=\"noopener\">Caroline Gutjahr</a> · May 2022 – Mar 2023",
     "work.hiwi.sum": "I ran my own project on how karrikin signalling interacts with auxin and ethylene in <i>Arabidopsis</i> root-hair formation, and crossed lines to get a triple mutant the group needed.",
-    "work.hiwi.fig": "Ink-stained <i>Lotus japonicus</i> root: the mycorrhizal fungus shows in blue",
-    "work.hiwi.alt": "Ink-stained Lotus japonicus root under the microscope",
+    "work.hiwi.fig": "<i>Lotus japonicus</i> root inoculated with rhizobia: infection sites and developing nodules in blue",
+    "work.hiwi.alt": "Lotus japonicus root inoculated with rhizobia, under the microscope",
     "work.hiwi.p1": "Alongside general lab support, I ran a project of my own on how karrikin signalling interacts with auxin and ethylene in root-hair formation. I worked with the <i>kai2</i>, <i>max2</i> and <i>smax1 smxl2</i> mutants under karrikin, auxin and ACC treatments at three potassium levels, and quantified the phenotypes with confocal microscopy and Fiji.",
     "work.hiwi.p2": "I also genotyped in 96-well plates, crossed lines to get a triple mutant the group needed, and helped with the mycorrhiza experiments in <i>Lotus japonicus</i>: hairy roots with <i>A. rhizogenes</i>, inoculation, staining and quantification of colonisation.",
 
