@@ -77,13 +77,13 @@ var TEXTOS = {
     "work.uco.fig": "Montaje para el Western blot",
     "work.uco.alt": "Cubeta para el Western blot con los cables conectados",
     "work.uco.p1": "El grupo estudiaba una ruta alternativa de uso de los ureidos en la planta, y para eso hacía falta producir en <i>E. coli</i> la ureidoglicina aminohidrolasa de <i>Arabidopsis</i>. Amplifiqué el gen desde cDNA de hoja, lo cloné por Gateway en un vector de expresión con cola de histidinas (comprobando cada paso por PCR de colonia, digestión y secuenciación), induje la expresión con IPTG y detecté la proteína de 37 kDa por SDS-PAGE, Coomassie y Western blot anti-His.",
-    "work.uco.p2": "Ya había diseñado la purificación y los ensayos de actividad cuando la COVID-19 cerró los laboratorios. El TFG, que hice con una beca de la Fundación Torres Gutiérrez, acabó siendo una propuesta científico-técnica, y saqué un 9,4.",
+    "work.uco.p2": "Ya había diseñado la purificación y los ensayos de actividad cuando la COVID-19 cerró los laboratorios. El TFG, que hice con una beca de excelencia de la Fundación Torres Gutiérrez, acabó siendo una propuesta científico-técnica, y saqué un 9,4.",
 
     "edu.title": "Formación",
     "edu.msc.title": "<a href=\"https://www.tum.de/en/studies/degree-programs/detail/agricultural-biosciences-master-of-science-msc\" target=\"_blank\" rel=\"noopener\">M.Sc. Agricultural Biosciences</a>",
     "edu.msc.meta": "<a href=\"https://www.tum.de/en/\" target=\"_blank\" rel=\"noopener\">Technical University of Munich (TUM)</a>, Freising · 120 ECTS · nota media 1,8 (escala alemana, 1,0 es la mejor) · en inglés",
     "edu.bsc.title": "Grado en Biología",
-    "edu.bsc.meta": "<a href=\"https://www.uco.es/\" target=\"_blank\" rel=\"noopener\">Universidad de Córdoba</a> · 240 ECTS · nota media 7,19/10 · TFG sobre metabolismo del nitrógeno en plantas (9,4)",
+    "edu.bsc.meta": "<a href=\"https://www.uco.es/\" target=\"_blank\" rel=\"noopener\">Universidad de Córdoba</a> · 240 ECTS · nota media 7,19/10 · TFG sobre metabolismo del nitrógeno en plantas (9,4) · beca de excelencia de la Fundación Torres Gutiérrez (2019/20), concedida por expediente y proyecto",
 
     "skills.title": "Competencias",
     "skills.lab.title": "Laboratorio",
@@ -176,13 +176,13 @@ var TEXTOS = {
     "work.uco.fig": "Western blot set-up",
     "work.uco.alt": "Western blot tank with the leads connected",
     "work.uco.p1": "The group was studying an alternative route for ureide use in plants, which required producing <i>Arabidopsis</i> ureidoglycine aminohydrolase in <i>E. coli</i>. I amplified the gene from leaf cDNA, cloned it by Gateway into a His-tagged expression vector (checking each step by colony PCR, restriction digest and sequencing), induced expression with IPTG and detected the 37 kDa protein by SDS-PAGE, Coomassie staining and anti-His Western blot.",
-    "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis, funded by a Fundación Torres Gutiérrez grant, ended up as a scientific-technical proposal and was graded 9.4/10.",
+    "work.uco.p2": "I had already designed the purification and activity assays when COVID-19 closed the labs. The thesis, funded by a Fundación Torres Gutiérrez excellence grant, ended up as a scientific-technical proposal and was graded 9.4/10.",
 
     "edu.title": "Education",
     "edu.msc.title": "<a href=\"https://www.tum.de/en/studies/degree-programs/detail/agricultural-biosciences-master-of-science-msc\" target=\"_blank\" rel=\"noopener\">M.Sc. Agricultural Biosciences</a>",
     "edu.msc.meta": "<a href=\"https://www.tum.de/en/\" target=\"_blank\" rel=\"noopener\">Technical University of Munich (TUM)</a>, Freising · 120 ECTS · grade 1.8 (German scale, 1.0 is best) · taught in English",
     "edu.bsc.title": "B.Sc. Biology",
-    "edu.bsc.meta": "<a href=\"https://www.uco.es/\" target=\"_blank\" rel=\"noopener\">University of Córdoba</a> · 240 ECTS · grade 7.19/10 · final-year thesis on nitrogen metabolism in plants (9.4)",
+    "edu.bsc.meta": "<a href=\"https://www.uco.es/\" target=\"_blank\" rel=\"noopener\">University of Córdoba</a> · 240 ECTS · grade 7.19/10 · final-year thesis on nitrogen metabolism in plants (9.4) · Fundación Torres Gutiérrez excellence grant (2019/20), awarded on academic record and project",
 
     "skills.title": "Skills",
     "skills.lab.title": "Laboratory",
